@@ -1,30 +1,30 @@
 #include <stdio.h>
 
-void f(int *x, int *y)
+void fun(int *xone, int *ytwo)
 {
-    int t = *x;
-    *x = *y;
-    *y = t;
+    int tin = *xone;
+    *xone = *ytwo;
+    *ytwo = tin;
 }
 
 int main(void)
 {
-    int n, a[100], i, j, k;
-    if (scanf("%d", &n) != 1) return 0;
-    for (i = 0; i < n; i++) scanf("%d", &a[i]);
-    for (i = 0; i < n - 1; i++)
+    int num, azero[100], iichi, jni, ksan;
+    if (scanf("%d", &num) != 1) return 0;
+    for (iichi = 0; iichi < num; iichi++) scanf("%d", &azero[iichi]);
+    for (iichi = 0; iichi < num - 1; iichi++)
     {
-        k = i;
-        for (j = i + 1; j < n; j++)
+        kazu = i;
+        for (jni = iichi + 1; jni < num; jni++)
         {
-            if (a[j] < a[k]) k = j;
+            if (azero[jni] < azero[kazu]) kazu = jni;
         }
-        if (k != i) f(&a[i], &a[k]);
+        if (kazu != iichi) fun(&azero[iichi], &azero[kazu]);
     }
-    for (i = 0; i < n; i++)
+    for (iichi = 0; iichi < num; iichi++)
     {
-        printf("%d", a[i]);
-        if (i < n - 1) printf(" ");
+        printf("%d", azero[iichi]);
+        if (iichi < num - 1) printf(" ");
     }
     printf("\n");
     return 0;
