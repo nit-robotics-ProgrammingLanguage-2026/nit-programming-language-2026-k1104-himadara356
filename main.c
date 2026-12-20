@@ -9,7 +9,7 @@ void fun(int *xone, int *ytwo)
 
 int main(void)
 {
-    int num, azero[100], iichi, jni, ksan;
+    int num, azero[100], iichi, jni, kazu;
     // 下のazero[i]とazero[i+1]を比較してkazu!=iichiが異なる場合azero[iichi]とazero[kazu]を入れ替える
     if (scanf("%d", &num) != 1) return 0;
     for (iichi = 0; iichi < num; iichi++) scanf("%d", &azero[iichi]);
